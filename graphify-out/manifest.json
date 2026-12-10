@@ -1,0 +1,422 @@
+{
+  "DESIGN.md": {
+    "mtime": 1796900575.0919397,
+    "seen": 1796915712.82348,
+    "ast_hash": "20baadd5b24d502e2701eae441503273",
+    "semantic_hash": "20baadd5b24d502e2701eae441503273"
+  },
+  "README.md": {
+    "mtime": 1796900575.0919397,
+    "seen": 1796915712.8234909,
+    "ast_hash": "d5ab662df6d3564c8a40a225bb21fc7d",
+    "semantic_hash": "d5ab662df6d3564c8a40a225bb21fc7d"
+  },
+  "designs/airbnb/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235004,
+    "ast_hash": "b235d533e49c18b1494af8c32df45519",
+    "semantic_hash": "b235d533e49c18b1494af8c32df45519"
+  },
+  "designs/airtable/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235025,
+    "ast_hash": "8bc81fd79f1d1b78a34c5114c8181fe3",
+    "semantic_hash": "8bc81fd79f1d1b78a34c5114c8181fe3"
+  },
+  "designs/apple/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235047,
+    "ast_hash": "9b1bde505a01daafb7e07263fe388bbe",
+    "semantic_hash": "9b1bde505a01daafb7e07263fe388bbe"
+  },
+  "designs/binance/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235059,
+    "ast_hash": "fc33ecbc3453cecd301c85152ae6f030",
+    "semantic_hash": "fc33ecbc3453cecd301c85152ae6f030"
+  },
+  "designs/bmw/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.823508,
+    "ast_hash": "e784793884b9a9d6898d23a837622b7f",
+    "semantic_hash": "e784793884b9a9d6898d23a837622b7f"
+  },
+  "designs/bugatti/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235095,
+    "ast_hash": "204fcbe6573c5ce21c84ba9d25f7e24f",
+    "semantic_hash": "204fcbe6573c5ce21c84ba9d25f7e24f"
+  },
+  "designs/cal/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235111,
+    "ast_hash": "2cd95b512d53fa03b220dda34e8eb238",
+    "semantic_hash": "2cd95b512d53fa03b220dda34e8eb238"
+  },
+  "designs/claude/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235126,
+    "ast_hash": "fc0144a144b6e818f720d8ebe5c891f5",
+    "semantic_hash": "fc0144a144b6e818f720d8ebe5c891f5"
+  },
+  "designs/clay/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235145,
+    "ast_hash": "d2b9de6ecab156f5da58baae336ea6bf",
+    "semantic_hash": "d2b9de6ecab156f5da58baae336ea6bf"
+  },
+  "designs/clickhouse/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235161,
+    "ast_hash": "9c557ee1d0d5de407265932ce1aa41ed",
+    "semantic_hash": "9c557ee1d0d5de407265932ce1aa41ed"
+  },
+  "designs/cohere/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235178,
+    "ast_hash": "bd24c057149a001e3c53c540bda37b54",
+    "semantic_hash": "bd24c057149a001e3c53c540bda37b54"
+  },
+  "designs/coinbase/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.823519,
+    "ast_hash": "12adb5b80e8283203e3ecbea6015a105",
+    "semantic_hash": "12adb5b80e8283203e3ecbea6015a105"
+  },
+  "designs/composio/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235202,
+    "ast_hash": "faeef9b43e428847132e000efd1325a2",
+    "semantic_hash": "faeef9b43e428847132e000efd1325a2"
+  },
+  "designs/cursor/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235214,
+    "ast_hash": "ec8fadcbb621c1f8192e329435ff63cf",
+    "semantic_hash": "ec8fadcbb621c1f8192e329435ff63cf"
+  },
+  "designs/elevenlabs/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235226,
+    "ast_hash": "951026d466d22f6708bc41f391390f64",
+    "semantic_hash": "951026d466d22f6708bc41f391390f64"
+  },
+  "designs/expo/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.823524,
+    "ast_hash": "a379dcd835cc94619c62391df06247f2",
+    "semantic_hash": "a379dcd835cc94619c62391df06247f2"
+  },
+  "designs/ferrari/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235252,
+    "ast_hash": "184568880e65ae5ae8270d24db916d54",
+    "semantic_hash": "184568880e65ae5ae8270d24db916d54"
+  },
+  "designs/figma/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235264,
+    "ast_hash": "50bd11728e3e59cd1485c2cbb5c62c6e",
+    "semantic_hash": "50bd11728e3e59cd1485c2cbb5c62c6e"
+  },
+  "designs/framer/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235276,
+    "ast_hash": "0e745e3ab23c9b0009eb900583c6771c",
+    "semantic_hash": "0e745e3ab23c9b0009eb900583c6771c"
+  },
+  "designs/hashicorp/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.823529,
+    "ast_hash": "d74ff6e53cc414e97a95bb283c7d8176",
+    "semantic_hash": "d74ff6e53cc414e97a95bb283c7d8176"
+  },
+  "designs/ibm/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235304,
+    "ast_hash": "84b598106aa22db9605dabdd4766151a",
+    "semantic_hash": "84b598106aa22db9605dabdd4766151a"
+  },
+  "designs/intercom/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235316,
+    "ast_hash": "181adb122e0967bf4c5c1992f8aecf80",
+    "semantic_hash": "181adb122e0967bf4c5c1992f8aecf80"
+  },
+  "designs/kraken/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.823533,
+    "ast_hash": "e3a163559d3f29d5cf932b9f12ff5767",
+    "semantic_hash": "e3a163559d3f29d5cf932b9f12ff5767"
+  },
+  "designs/lamborghini/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.823534,
+    "ast_hash": "240e15c75a899594083f4b37b5741514",
+    "semantic_hash": "240e15c75a899594083f4b37b5741514"
+  },
+  "designs/linear.app/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235354,
+    "ast_hash": "243cb825cfd1dad7bb88f61109f62d33",
+    "semantic_hash": "243cb825cfd1dad7bb88f61109f62d33"
+  },
+  "designs/lovable/DESIGN.md": {
+    "mtime": 1796900575.094305,
+    "seen": 1796915712.8235366,
+    "ast_hash": "d33b05a430b8e17189d0a5bff39d3458",
+    "semantic_hash": "d33b05a430b8e17189d0a5bff39d3458"
+  },
+  "designs/mastercard/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.8235376,
+    "ast_hash": "014789f82b259c10607eb3793498b6b5",
+    "semantic_hash": "014789f82b259c10607eb3793498b6b5"
+  },
+  "designs/meta/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.823539,
+    "ast_hash": "7975c2b5f5612c637001fe06e55e4c39",
+    "semantic_hash": "7975c2b5f5612c637001fe06e55e4c39"
+  },
+  "designs/minimax/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.8235402,
+    "ast_hash": "6266102ae43a5af5108e474b4cde7c30",
+    "semantic_hash": "6266102ae43a5af5108e474b4cde7c30"
+  },
+  "designs/mintlify/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.8235414,
+    "ast_hash": "7e10865c35b073aa333801b43b8ba2e6",
+    "semantic_hash": "7e10865c35b073aa333801b43b8ba2e6"
+  },
+  "designs/miro/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.823543,
+    "ast_hash": "240222810bb14a4abd6f4c95fbc72adc",
+    "semantic_hash": "240222810bb14a4abd6f4c95fbc72adc"
+  },
+  "designs/mistral.ai/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.8235445,
+    "ast_hash": "0454bee5a0b1cbce5f34b69020a41c29",
+    "semantic_hash": "0454bee5a0b1cbce5f34b69020a41c29"
+  },
+  "designs/mongodb/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.823546,
+    "ast_hash": "a567143d28214181ad4bb4f54c9d9349",
+    "semantic_hash": "a567143d28214181ad4bb4f54c9d9349"
+  },
+  "designs/nike/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.8235471,
+    "ast_hash": "a9e0fe7a62a20c6be2b28dd390d3a5d9",
+    "semantic_hash": "a9e0fe7a62a20c6be2b28dd390d3a5d9"
+  },
+  "designs/notion/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.823548,
+    "ast_hash": "c3ab81bd9e03835bfbf5d4a847c7654c",
+    "semantic_hash": "c3ab81bd9e03835bfbf5d4a847c7654c"
+  },
+  "designs/nvidia/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.8235495,
+    "ast_hash": "e6aba5087c5818578f98f8fb54655f3d",
+    "semantic_hash": "e6aba5087c5818578f98f8fb54655f3d"
+  },
+  "designs/ollama/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.8235505,
+    "ast_hash": "b6ebeb247f4ac48aa3a11e013fbf871c",
+    "semantic_hash": "b6ebeb247f4ac48aa3a11e013fbf871c"
+  },
+  "designs/opencode.ai/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.8235517,
+    "ast_hash": "8bcaac95d14fa9a64d7c936d7024f729",
+    "semantic_hash": "8bcaac95d14fa9a64d7c936d7024f729"
+  },
+  "designs/pinterest/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.823553,
+    "ast_hash": "7bef702a745674a757dfa6861383ca0f",
+    "semantic_hash": "7bef702a745674a757dfa6861383ca0f"
+  },
+  "designs/playstation/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.8235543,
+    "ast_hash": "8b2e094617a20b3621994b906645d43e",
+    "semantic_hash": "8b2e094617a20b3621994b906645d43e"
+  },
+  "designs/posthog/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.8235555,
+    "ast_hash": "a23960d9e4f2e04991acf29fbdeb3b5b",
+    "semantic_hash": "a23960d9e4f2e04991acf29fbdeb3b5b"
+  },
+  "designs/raycast/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.823558,
+    "ast_hash": "2e8de3153f250eaa7219493ae410318b",
+    "semantic_hash": "2e8de3153f250eaa7219493ae410318b"
+  },
+  "designs/renault/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.8235595,
+    "ast_hash": "d30d0523dba8e546a2a6b22ee2d26653",
+    "semantic_hash": "d30d0523dba8e546a2a6b22ee2d26653"
+  },
+  "designs/replicate/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.823561,
+    "ast_hash": "de6db0384aeb8fadf97a9c070dabaa04",
+    "semantic_hash": "de6db0384aeb8fadf97a9c070dabaa04"
+  },
+  "designs/resend/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.8235621,
+    "ast_hash": "a60d0d21e7ce6a81db0dea77e38d5e68",
+    "semantic_hash": "a60d0d21e7ce6a81db0dea77e38d5e68"
+  },
+  "designs/revolut/DESIGN.md": {
+    "mtime": 1796900575.0959399,
+    "seen": 1796915712.8235638,
+    "ast_hash": "85d8c7689a369e954fa36ba94c9632d6",
+    "semantic_hash": "85d8c7689a369e954fa36ba94c9632d6"
+  },
+  "designs/runwayml/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235648,
+    "ast_hash": "76f06556f3eec61fd3344d565b3e17e1",
+    "semantic_hash": "76f06556f3eec61fd3344d565b3e17e1"
+  },
+  "designs/sanity/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235664,
+    "ast_hash": "18437d8736def4a540b9ca616aa5b40c",
+    "semantic_hash": "18437d8736def4a540b9ca616aa5b40c"
+  },
+  "designs/sentry/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235674,
+    "ast_hash": "efa32c247bb1c65f2a66e55b72703e77",
+    "semantic_hash": "efa32c247bb1c65f2a66e55b72703e77"
+  },
+  "designs/shopify/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235688,
+    "ast_hash": "49bdb650c305fc8f9ed60bdb73f2c9ad",
+    "semantic_hash": "49bdb650c305fc8f9ed60bdb73f2c9ad"
+  },
+  "designs/spacex/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235703,
+    "ast_hash": "fb81e582e402685619abcddf9ad45d63",
+    "semantic_hash": "fb81e582e402685619abcddf9ad45d63"
+  },
+  "designs/spotify/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235717,
+    "ast_hash": "ee018c3dc2a653809ebbea22a4fd6a82",
+    "semantic_hash": "ee018c3dc2a653809ebbea22a4fd6a82"
+  },
+  "designs/stripe/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235734,
+    "ast_hash": "375f81efce217954c06f9d9f5c45c250",
+    "semantic_hash": "375f81efce217954c06f9d9f5c45c250"
+  },
+  "designs/supabase/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235745,
+    "ast_hash": "6eeeb5fa4a481977be0cfd2ef529e24d",
+    "semantic_hash": "6eeeb5fa4a481977be0cfd2ef529e24d"
+  },
+  "designs/superhuman/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235757,
+    "ast_hash": "10c1d57ca8c2d8a8b2e1071310995ef9",
+    "semantic_hash": "10c1d57ca8c2d8a8b2e1071310995ef9"
+  },
+  "designs/tesla/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235776,
+    "ast_hash": "09f88bf44172b0ca07ec9d964425a518",
+    "semantic_hash": "09f88bf44172b0ca07ec9d964425a518"
+  },
+  "designs/theverge/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235788,
+    "ast_hash": "18b07f34157911e5044a1d388956ce8a",
+    "semantic_hash": "18b07f34157911e5044a1d388956ce8a"
+  },
+  "designs/together.ai/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235803,
+    "ast_hash": "7ddab56be53e9a3203fe26ea50a347ed",
+    "semantic_hash": "7ddab56be53e9a3203fe26ea50a347ed"
+  },
+  "designs/uber/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235815,
+    "ast_hash": "5bc222b1d338c4354754c714d10e1004",
+    "semantic_hash": "5bc222b1d338c4354754c714d10e1004"
+  },
+  "designs/vercel/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.823583,
+    "ast_hash": "20baadd5b24d502e2701eae441503273",
+    "semantic_hash": "20baadd5b24d502e2701eae441503273"
+  },
+  "designs/vodafone/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235843,
+    "ast_hash": "06cb8f7e81e3c348e37e1e742daebd27",
+    "semantic_hash": "06cb8f7e81e3c348e37e1e742daebd27"
+  },
+  "designs/voltagent/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235855,
+    "ast_hash": "c51b97c478fde3426514a08658453b9f",
+    "semantic_hash": "c51b97c478fde3426514a08658453b9f"
+  },
+  "designs/warp/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235867,
+    "ast_hash": "d174d67da4b5c4c491a38fb8a429e3a3",
+    "semantic_hash": "d174d67da4b5c4c491a38fb8a429e3a3"
+  },
+  "designs/webflow/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235884,
+    "ast_hash": "2ca1d836a55a87f776fb3e28db27432a",
+    "semantic_hash": "2ca1d836a55a87f776fb3e28db27432a"
+  },
+  "designs/wired/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235896,
+    "ast_hash": "04fe17192afac8a6c90a1070c44f22d6",
+    "semantic_hash": "04fe17192afac8a6c90a1070c44f22d6"
+  },
+  "designs/wise/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235912,
+    "ast_hash": "d84eb99d5e804b4fe334a86ebfffeac0",
+    "semantic_hash": "d84eb99d5e804b4fe334a86ebfffeac0"
+  },
+  "designs/x.ai/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235927,
+    "ast_hash": "497fac731f68f878cefc7b9d9d3e8f24",
+    "semantic_hash": "497fac731f68f878cefc7b9d9d3e8f24"
+  },
+  "designs/zapier/DESIGN.md": {
+    "mtime": 1796900575.0999398,
+    "seen": 1796915712.8235936,
+    "ast_hash": "a23ccfeaab80d64a117e9c4174aa9394",
+    "semantic_hash": "a23ccfeaab80d64a117e9c4174aa9394"
+  }
+}
